@@ -1,0 +1,189 @@
+/* BODY */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* ALL SECTIONS */
+.section {
+  padding: 80px 20px;
+}
+
+/* HOME SECTION */
+#home {
+  height: 100vh;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* HOME TEXT */
+#home h1 {
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+#home p {
+  font-size: 18px;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+
+/* BUTTON */
+#home .btn {
+  background: #e0e0e0;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+}
+
+/* ABOUT */
+#about {
+  background: #111;
+  color: white
+}
+
+/* DARK SECTIONS */
+#skills,
+#projects,
+#contact {
+  background: #111;
+  color: white;
+}
+
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  padding: 4px;
+
+  
+  background: linear-gradient(45deg,
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5bd5
+  );
+
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.profile-img img,
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: white;
+}
+
+
+.card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+
+.navbar {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Smooth section appearance */
+.section {
+  transition: all 0.5s ease-in-out;
+}
+
+/* CARD HOVER EFFECT */
+.card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* When hover on card */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* BUTTON TRANSITION */
+button, .btn {
+  transition: all 0.3s ease;
+}
+
+button:hover, .btn:hover {
+  transform: scale(1.05);
+}
+
+
+
+#projects .card-img-top {
+  height: 250px;       
+  object-fit: cover;   
+  object-position: top center; 
+}
+
+
+#projects .row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#projects .col-md-6 {
+  display: flex;
+}
+
+#projects .card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+
+#achievements .row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+
+#achievements .col-md-4 {
+  display: flex;
+}
+
+
+#achievements .card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+
+#education .row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#education .col-md-4 {
+  display: flex;
+}
+
+#education .card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
