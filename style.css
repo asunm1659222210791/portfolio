@@ -187,3 +187,13 @@ button:hover, .btn:hover {
   flex-direction: column;
   width: 100%;
 }
+
+
+/* Phone landscape mode-ku mattum indha style apply aagum */
+@media screen and (max-device-width: 900px) and (orientation: landscape) {
+  .profile-pic-class {
+    max-width: 120px; 
+    height: auto;
+    margin-top: 20px;
+  }
+}
